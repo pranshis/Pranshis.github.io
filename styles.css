@@ -21,8 +21,3 @@
 .education-card .card-top{margin-bottom:19px}
 .education-card .date-label{text-align:right}
 @media(max-width:400px){.edu-logo{height:65px;min-width:92px}.education-card .card-top{gap:12px;margin-bottom:19px}}
-.hero-art{background:linear-gradient(154deg,#95495D,#641F35,#451323)}
-.monogram span{color:#D9B6BF}
-.education-section,.skills-section{background:#F1E4E7}
-h2 em{color:#95495D}
-.period,.logo span{color:#B8798C}
